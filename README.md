@@ -1,6 +1,7 @@
-# Jeay 方法一 · make.fun 参赛草稿（未提交）
+# Jeay 方法一 · make.fun 参赛作品
 
-准备时间：2026-12-04 下午约 13:50（北京时间），Taylor 尚未选定参赛项目、尚未确认有无 Solana / Phantom 钱包。
+仓库：https://github.com/axiuu666-sketch/makefun-news-image-20261204
+准备时间：2026-12-04（北京时间），Taylor 尚未确认有无 Solana / Phantom 钱包。
 
 ## 已核对的实况（2026-12-04 22:43 再次核对，make.fun 官方 feed）
 
@@ -24,7 +25,7 @@
 ## 还没做的事（需要 Taylor 决定）
 
 1. **已是终版**：12 月 4 日晚间新闻已补进去了，不用再等。
-2. 未建 GitHub 仓库、未提交。按规则须用 Taylor 自己的 GitHub 账号建公开仓库（比赛开始后创建、OSI 开源协议），程序放根目录 `main.py`，并附上搭建过程的完整 AI 对话记录。
+2. **仓库已建好**：公开仓库 https://github.com/axiuu666-sketch/makefun-news-image-20261204 ，MIT 协议，`main.py` 在根目录，完整对话记录在 `TRANSCRIPT.md`。**还没在 make.fun 上提交**，提交要用 Taylor 自己的 Solana 密钥对和 API key。
 3. 未碰钱包。领奖要 Taylor 自己的 Solana 密钥对和 API key；不要填视频里作者的地址。Taylor 22:04 说没有钱包，Phantom 几分钟能建好，助记词要手抄收好、绝不发给任何人。
 4. 笑话赛备选（均为一句、200 字符以内，已数字数）：
    - 127 字符：“Our stand-up meeting has a strict 15-minute limit, which we enforce by spending 45 minutes debating what counts as standing up.”
@@ -34,5 +35,4 @@
 
 ## Taylor 只需回答
 
-- 先做新闻图片赛，还是先拿笑话赛走通一次流程？
-- 有没有 Solana / Phantom 钱包？没有的话，作品先备好，钱包那步留给 Taylor 自己操作。
+- 有没有 Solana / Phantom 钱包？没有的话，作品先备好，钱包那步留给 Taylor 自己操作，钱包建好后才能在 make.fun 上提交。
